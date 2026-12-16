@@ -1,5 +1,7 @@
 # Combate de Midgard · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Roleplay abilities for Minecraft Fabric.
 
 Habilidades para personagens de RPG no Minecraft.
